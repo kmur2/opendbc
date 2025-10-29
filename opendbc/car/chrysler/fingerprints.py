@@ -278,6 +278,42 @@ FW_VERSIONS = {
       b'68676877AB',
     ],
   },
+  CAR.JEEP_CHEROKEE_2021: {
+    # Combination Meter / BCM
+    (Ecu.combinationMeter, 0x480, None): [
+        b'\x00\x00\x00\x08\x00\x0e\x80\x00',
+        b'\x00\x00\x00\x08\x00\x13@\x00',
+    ],
+    # Airbag / SRS
+    (Ecu.srs, 0x488, None): [
+        b'\x00\x0f\xc0\x00\xfc',
+        b'\x00\x0f\xc6\t\xbc',
+    ],
+    # ABS
+    (Ecu.abs, 0x494, None): [
+        b'\x1b\xb4\xb7\xd0\x18\xf3',
+        b'\x1b\xb1\xb7\xd0\x1a\x1a',
+    ],
+    # EPS (Electric Power Steering)
+    (Ecu.eps, 0x492, None): [
+        b'\x04\x110\'\xb5|\x98\x9e',
+        b'\x03\xd50\'\xdd\x81\xba\xdd',
+    ],
+    # Engine
+    (Ecu.engine, 0x7e0, None): [
+        b'\x00\x00\x04c\x00\xd6\x00\xf9',
+        b'\x00\x00\x04z\x01\n\x00\xb2',
+    ],
+    # Transmission
+    (Ecu.transmission, 0x7e1, None): [
+        b'\x00\x00\x00\x0c\xcc\x0c4',
+        b'\x00\x00\x00\x0c\xcc\t]',
+    ],
+    # Forward radar / other modules (optional)
+    (Ecu.fwdRadar, 0x753, None): [
+        b'\x00\x00\x04\x00\x00\x00\x07\xec',
+    ],
+}
   CAR.JEEP_GRAND_CHEROKEE: {
     (Ecu.combinationMeter, 0x742, None): [
       b'68243549AG',
